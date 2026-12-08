@@ -38,6 +38,18 @@
 - **事實歸事實，觀點歸觀點。** 深度評論附上出處，編輯的判斷另外成段，把決定權留給你。
 - **敢下判斷，也留下證偽條件。** 接下來盯哪個訊號？出現什麼，就代表我們看錯了？
 
+## 給開發者
+
+### [Kronos 台股實測](https://github.com/magicnews-tw/kronos-taiwan-test)
+
+K 線基礎模型 Kronos 拿到台股能不能用？猜漲跌輸給「每天猜漲」，估震盪卻真的有用。程式與完整成績都公開。
+
+### [PageFeel：網頁丟給 AI，不用再截圖](https://chromewebstore.google.com/detail/bhnhkcobiecjdncjelpmckaimgkclmha)
+
+一鍵把眼前的網頁變成 AI 讀得懂的文字，連按鈕都編好號，貼給 ChatGPT、Claude、Gemini 就能問。轉換全在你的瀏覽器裡完成。免費 Chrome 擴充功能，由同一個團隊 NPG 製作。
+
+<a href="https://chromewebstore.google.com/detail/bhnhkcobiecjdncjelpmckaimgkclmha"><img src="pagefeel.png" alt="PageFeel 把網頁轉成 AI 讀得懂的文字" width="600"></a>
+
 ## 說明
 
 - 內容由 AI 協助整理、翻譯與撰寫，重要決定請回到原始報導查證。
@@ -47,6 +59,8 @@
 ## English
 
 **MagicNews is a daily news briefing from Taiwan, written in Traditional Chinese.** It tracks how major stories in AI, geopolitics and markets change over time, keeps sourced facts separate from opinion, and states what would prove its analysis wrong. AI helps compile, translate and write the content. Free to read at [magicnews.tw](https://magicnews.tw/).
+
+For developers: [Kronos tested on Taiwan stocks](https://github.com/magicnews-tw/kronos-taiwan-test/blob/main/README.en.md), and [PageFeel](https://chromewebstore.google.com/detail/bhnhkcobiecjdncjelpmckaimgkclmha), our free Chrome extension that turns any page into text an AI can read.
 
 ---
 
